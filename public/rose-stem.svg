@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 640" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="stalk" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#0f2418"/>
+      <stop offset="35%" stop-color="#1e4a2e"/>
+      <stop offset="72%" stop-color="#2d6a3d"/>
+      <stop offset="100%" stop-color="#1a3d28"/>
+    </linearGradient>
+    <linearGradient id="stalkEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a160f"/>
+      <stop offset="50%" stop-color="#2a5c38"/>
+      <stop offset="100%" stop-color="#0a160f"/>
+    </linearGradient>
+    <linearGradient id="sepal" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#1a3d24"/>
+      <stop offset="100%" stop-color="#3d6b48"/>
+    </linearGradient>
+  </defs>
+  <!-- main stalk: reads clearly as a vertical rose stem -->
+  <path
+    d="M60 636 C56 520 54 400 58 280 C62 160 60 80 60 28"
+    stroke="url(#stalk)"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+  <path
+    d="M60 636 C56 520 54 400 58 280 C62 160 60 80 60 28"
+    stroke="url(#stalkEdge)"
+    stroke-width="4"
+    stroke-linecap="round"
+    opacity="0.45"
+  />
+  <!-- thorns -->
+  <path d="M52 520 L38 508 L44 500" fill="#1a3020" opacity="0.9"/>
+  <path d="M70 420 L86 408 L78 398" fill="#1a3020" opacity="0.88"/>
+  <path d="M54 320 L40 312 L46 302" fill="#1a3020" opacity="0.85"/>
+  <path d="M68 220 L82 210 L74 200" fill="#1a3020" opacity="0.82"/>
+  <path d="M56 140 L44 132 L50 122" fill="#1a3020" opacity="0.78"/>
+  <!-- small leaves -->
+  <path d="M58 480 Q22 458 18 428 Q34 452 58 468" fill="#2a5234" opacity="0.9"/>
+  <path d="M62 360 Q98 338 104 308 Q86 332 62 348" fill="#2d5a38" opacity="0.88"/>
+  <path d="M58 260 Q26 242 20 214 Q38 234 58 250" fill="#2a5234" opacity="0.85"/>
+  <!-- calyx / sepals at top -->
+  <path d="M60 32 L42 8 L48 22 L36 18 L52 28 L60 12 L68 28 L84 18 L72 22 L78 8 Z" fill="url(#sepal)" opacity="0.95"/>
+  <ellipse cx="60" cy="30" rx="9" ry="5" fill="#234228" opacity="0.9"/>
+</svg>
