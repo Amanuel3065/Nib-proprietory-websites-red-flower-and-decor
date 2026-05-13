@@ -6,6 +6,7 @@ import { motion, useReducedMotion } from "framer-motion";
 import { useCart } from "@/context/cart-context";
 import { useLanguage } from "@/context/language-context";
 import { formatEtbFromMinor } from "@/lib/format";
+import { arrangementHeroSrc } from "@/lib/arrangement-media";
 import { unitPriceForPackaging } from "@/lib/packaging";
 
 export function ProductCard({ product }: { product: Product }) {
@@ -22,7 +23,7 @@ export function ProductCard({ product }: { product: Product }) {
     });
   }
 
-  const src = product.imageUrl;
+  const heroSrc = arrangementHeroSrc(product.slug, product.imageUrl);
 
   return (
     <motion.article
@@ -37,13 +38,13 @@ export function ProductCard({ product }: { product: Product }) {
       <div
         className="relative aspect-[4/3] w-full overflow-hidden"
         style={{
-          background: src
+          background: heroSrc
             ? "linear-gradient(180deg, rgb(248 245 247), rgb(228 218 224))"
             : "linear-gradient(135deg, var(--accent-soft), var(--cream))",
         }}
       >
-        {src ? (
-          <Image src={src} alt={product.name} fill className="object-cover" sizes="(max-width: 640px) 100vw, 360px" />
+        {heroSrc ? (
+          <Image src={heroSrc} alt={product.name} fill className="object-cover" sizes="(max-width: 640px) 100vw, 360px" />
         ) : (
           <div className="flex h-full items-center justify-center p-6 text-center font-serif text-lg font-semibold text-[var(--accent-strong)]/45">
             {product.name}

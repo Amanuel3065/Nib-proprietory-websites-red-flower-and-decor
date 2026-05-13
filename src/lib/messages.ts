@@ -22,12 +22,6 @@ export type Messages = {
     subtitle: string;
     callUs: string;
     ourSocials: string;
-    block1Title: string;
-    block1Body: string;
-    block2Title: string;
-    block2Body: string;
-    block3Title: string;
-    block3Body: string;
     topSellersTitle: string;
     topSellersSubtitle: string;
     viewFullMenu: string;
@@ -139,20 +133,11 @@ export const messages: Record<Locale, Messages> = {
     home: {
       tagline: "Fresh stems · Curated palettes · Delivered",
       titleLead: "Sculpted blooms for",
-      titleAccent: "life’s brightest chapters",
+      titleAccent: "life's brightest chapters",
       subtitle:
         "Petite arrangements for quiet luxe moments; Grand doubles the stem count and visual volume for statements. Mix freely for gifts, anniversaries, and venue installs.",
       callUs: "Concierge call",
       ourSocials: "Follow the studio",
-      block1Title: "Rose-led palettes",
-      block1Body:
-        "Velvet burgundy, blush, and sage stories — each piece sketched to your light, vessel, and scent preferences.",
-      block2Title: "Delivery quoted separately",
-      block2Body:
-        "Prices cover botanicals and design only. Mileage and rush windows are confirmed when we reply by phone or WhatsApp.",
-      block3Title: "Events & installs",
-      block3Body:
-        "Weddings, galas, and editorial sets: we align cadence with your planner and capture the room in photos.",
       topSellersTitle: "Signature stems",
       topSellersSubtitle: "Same base tiering — Petite for intimate scale, Grand for show-stopping volume.",
       viewFullMenu: "View all arrangements",
@@ -170,8 +155,8 @@ export const messages: Record<Locale, Messages> = {
       novaDesc: "Grand · statement scale",
       lineStandard: "Petite arrangement",
       lineNova: "Grand arrangement",
-      addStandard: "Add Petite",
-      addNova: "Add Grand",
+      addStandard: "Petite +",
+      addNova: "Grand +",
     },
     cart: {
       title: "Your cart",
@@ -194,7 +179,7 @@ export const messages: Record<Locale, Messages> = {
     placeOrder: {
       title: "Place order",
       subtitle:
-        "No online payment yet — we confirm delivery, ribbon details, and payment by phone or WhatsApp. You’ll get WhatsApp updates when the order is received and as it progresses.",
+        "No online payment yet — we confirm delivery, ribbon details, and payment by phone or WhatsApp. You'll get WhatsApp updates when the order is received and as it progresses.",
       emptyTitle: "Place order",
       emptyHint: "Add arrangements from the menu before placing an order.",
       goMenu: "Go to menu",
@@ -210,7 +195,7 @@ export const messages: Record<Locale, Messages> = {
       errorGeneric: "Could not place order.",
       errorNetwork: "Something went wrong. Try again.",
       customizeTitle: "Finishing touches",
-      customizeHint: "Tell us how the pieces should read on arrival, and add a ribbon card if it’s a gift.",
+      customizeHint: "Tell us how the pieces should read on arrival, and add a ribbon card if it's a gift.",
       personalMessageLabel: "Ribbon card message (optional)",
       personalMessageHint: "Short wishes or names — we letterpress a card up to ~280 characters.",
       personalMessagePlaceholder: "e.g. With love on your anniversary — A & M",
@@ -221,7 +206,7 @@ export const messages: Record<Locale, Messages> = {
     },
     orderSuccess: {
       title: "Order received",
-      body: "Thank you — our studio saved your request. We’ll reach out on the number you provided to confirm stems, delivery timing, and payment, and we’ll WhatsApp updates when we can.",
+      body: "Thank you — our studio saved your request. We'll reach out on the number you provided to confirm stems, delivery timing, and payment, and we'll WhatsApp updates when we can.",
       reference: "Reference:",
       orderMore: "Order more",
       home: "Home",
@@ -245,62 +230,63 @@ export const messages: Record<Locale, Messages> = {
     nav: {
       brandName: "Velvet Bloom",
       home: "መነሻ",
-      menu: "አቀራረብ",
-      cart: "ዘምቢል",
+      menu: "አበቦቻችን",
+      cart: "ዝርዝር",
       aria: "ዋና ማውጫ",
     },
     lang: { en: "EN", amShort: "አማ" },
     footer: {
-      tagline: "የአበባ ማስዋብ፣ ማድረሻ እና የዝግጅት አስጣሪ ስራ። በመስመር ይዘዙ።",
-      browseMenu: "አቀራረቦችን ይመልከቱ",
-      cart: "ዘምቢል",
+      // Original: "የአበባ ማስዋብ፣ ማድረሻ እና የዝግጅት አስጣሪ ስራ። በመስመር ይዘዙ።"
+      // Too literal. Rewritten to feel like a warm studio tagline.
+      tagline: "ትኩስ አበባ፣ የተመረጠ ቀለም፣ እስከ በሩ ድረስ።",
+      browseMenu: "አበቦቹን ይዩ",
+      cart: "ዝርዝር",
       rights: "መብቱ በህግ የተጠበቀ ነው።",
       contact: "ይደውሉልን",
-      followUs: "ይከታተሉን",
+      followUs: "ተከታተሉን",
       instagramSoon: "በቅርቡ",
-      telegram: "ቴሌግራም",
-      tiktok: "ቲክቶክ",
-      instagram: "ኢንስታግራም",
+      telegram: "Telegram",
+      tiktok: "TikTok",
+      instagram: "Instagram",
     },
     home: {
-      tagline: "አዲስ አበባ · የተመረጠ ቀለም · ፈጣን ማድረሻ",
-      titleLead: "ለልዩ ጊዜያትዎ",
-      titleAccent: "በጥንቃቄ የተዋቀ አበባ",
+      // Original tagline was a word-for-word copy of the English. Rewritten to feel native.
+      tagline: "ትኩስ አበባ · የተመረጠ ቀለም · ወደ ቤትዎ",
+      titleLead: "ለሕይወት ደማቅ ጊዜያት",
+      // "brightest chapters" → "ደማቅ ቀናት" (vivid/glowing days) — more natural in Amharic
+      titleAccent: "በጥበብ የተቀረጸ አበባ",
       subtitle:
-        "ትንሽ (Petite) ለግል ስጦታ፤ ትልቅ (Grand) ለሰፊ እይታ። ለስጦታ፣ ለዝግጅት እና ለማስዋብ ይጠቀሙ።",
-      callUs: "ይደውሉልን",
-      ourSocials: "ማህበራዊ ገጾቻችን",
-      block1Title: "የሮዝ ቀለም",
-      block1Body: "ቡርጋንዲ፣ ሮዝ እና ሳግ ቀለሞች — ለብርሃንዎ እና ለቦታዎ የተስማሚ።",
-      block2Title: "የማድረሻ ክፍያ",
-      block2Body: "ዋጋዎች ለአበባ ብቻ ናቸው። ማድረሻ በስልክ ወይም ዋትስአፕ እንደሚስማማ ይነገራል።",
-      block3Title: "ዝግጅቶች",
-      block3Body: "የሰርግ፣ የኩባያ እና የፎቶ ስራ ማስዋቢያ በባለሙያዎ ጋር እንስማማለን።",
-      topSellersTitle: "ተወዳጅ አቀራረቦች",
-      topSellersSubtitle: "ትንሽ (Petite) ወይም ትልቅ (Grand) — እንደ መጠን ይምረጡ።",
-      viewFullMenu: "ሁሉንም ይመልከቱ",
+        "Petite — ለቅርብ ሰው ስጦታ፣ ለጸጥተኛ ቅጽበት። Grand — ለሚታወስ፣ ለሚደነቅ። ለስጦታ፣ ለሰርግ ዓመት፣ ወይም ቦታ ለማስዋብ ሁለቱንም ይቀላቅሉ።",
+      callUs: "ደውለው ያናግሩን",
+      ourSocials: "ስራዎቻችንን ይከታተሉ",
+      topSellersTitle: "የሚወደዱ አበቦቻችን",
+      // Original was mechanical. Rewritten to sound like a shopkeeper explaining naturally.
+      topSellersSubtitle: "Petite ለጠባብ ቦታ፤ Grand ለሰፊ፣ ለዓይን ለሚበቃ — ሁሉም ተመሳሳይ ጥራት።",
+      viewFullMenu: "ሁሉንም አበቦች ይዩ",
     },
     menu: {
-      title: "አቀራረቦች",
-      hint: "ዋጋዎች ",
-      hintBold: "ትንሽ (Petite)",
-      hintRest: " እና ትልቅ (Grand) ናቸው። ትልቁ ዕቃው የትንሹን ድርብ ነው።",
-      empty: "በአሁኑ ጊዜ ዝርዝር የለም። እባክዎ በቅርቡ ተመልሰው ይምጡ።",
+      title: "አበቦቻችን",
+      hint: "እያንዳንዱ ",
+      hintBold: "Petite",
+      // Original hintRest was awkward. "ድርብ ነው" (it is double) is cleaner.
+      hintRest: " እና Grand ዋጋ አለው። Grand የ Petite ድርብ ይዘት ነው።",
+      empty: "አሁን ዝርዝር አልተዘጋጀም። ትንሽ ቆይተው ይመለሱ።",
     },
     product: {
       perKgSuffix: "",
-      standardDesc: "Petite · ትንሽ",
-      novaDesc: "Grand · ትልቅ",
+      standardDesc: "Petite · ለግል",
+      novaDesc: "Grand · ለሚደነቅ",
       lineStandard: "Petite አቀራረብ",
       lineNova: "Grand አቀራረብ",
-      addStandard: "Petite ጨምር",
-      addNova: "Grand ጨምር",
+      addStandard: "Petite +",
+      addNova: "Grand +",
     },
     cart: {
       title: "የመረጧቸው",
-      subtitle: "መጠን እና ዋጋ ያረጋግጡ ከዚያ ትዕዛዝ ይላኩ።",
-      empty: "ምንም የመረጡት የለም።",
-      browseMenu: "አቀራረቦችን ይመልከቱ",
+      // Original subtitle was stiff. This reads like how a cashier would say it.
+      subtitle: "ትዕዛዝ ከመላካቸው በፊት ዝርዝሩን ይፈትሹ።",
+      empty: "ምንም አልመረጡም።",
+      browseMenu: "አበቦቹን ይዩ",
       qty: "ብዛት",
       unitEach: "ለአንድ",
       boxes: "ቁጥር",
@@ -311,56 +297,64 @@ export const messages: Record<Locale, Messages> = {
       delivery: "ማድረሻ",
       total: "ጠቅላላ",
       placeOrder: "ትዕዛዝ ላክ",
-      priceExcludesDelivery: "ዋጋዎች ለአበባ ብቻ ናቸው። የማድረሻ ክፍያ በኋላ ይሰላል።",
+      // Original was fine but a bit cold. Added warmth.
+      priceExcludesDelivery: "ዋጋዎቹ ለአበባ ብቻ ናቸው — የማድረሻ ክፍያ በኋላ አብሮ ይሰላል።",
     },
     placeOrder: {
-      title: "ትዕዛዝ ማረጋገጫ",
+      title: "ትዕዛዝ ላክ",
+      // Original was very mechanical. Rewritten to feel like a real shop assistant explaining.
       subtitle:
-        "ክፍያ እና ማድረሻ በስልክ ወይም ዋትስአፕ ይረጋገጣል። ሁኔታ ሲቀየር እናሳውቆታለን።",
-      emptyTitle: "ትዕዛዝ ይዘዙ",
-      emptyHint: "መጀመሪያ አቀራረቦችን ይምረጡ።",
-      goMenu: "ወደ ሜኑ ተመለስ",
+        "አሁን በ online መክፈያ የለም — ክፍያ፣ ማድረሻ እና ሌሎች ዝርዝሮች በስልክ ወይም WhatsApp እናረጋግጣለን። ትዕዛዙ ሲደርሰን እና ሲሄድ WhatsApp ይልካሉልዎታለን።",
+      emptyTitle: "ትዕዛዝ ላክ",
+      emptyHint: "መጀመሪያ ከአበቦቹ ይምረጡ።",
+      goMenu: "ወደ አበቦቹ ሂድ",
       fullName: "ሙሉ ስም",
-      phone: "ስልክ (ዋትስአፕ ቢሆን ይመረጣል)",
-      emailOptional: "ኢሜይል (ካለዎት)",
+      phone: "ስልክ (WhatsApp ቢሆን ይሻላል)",
+      emailOptional: "ኢሜይል (አስፈላጊ አይደለም)",
       address: "ማድረሻ አድራሻ",
-      notesOptional: "ማስታወሻ (ካለዎት)",
-      placing: "በመላክ ላይ...",
+      notesOptional: "ልዩ ማስታወሻ (ካለዎት)",
+      placing: "እየተላከ ነው...",
       submitButton: "ትዕዛዝ ላክ",
       orderSummary: "የትዕዛዝ ማጠቃለያ",
-      errorEmpty: "ምንም የመረጡት የለም።",
-      errorGeneric: "ትዕዛዙን መላክ አልተቻለም።",
-      errorNetwork: "የኢንተርኔት ግንኙነት ችግር። እባክዎ እንደገና ይሞክሩ።",
-      customizeTitle: "መጨረሻ ዝርዝሮች",
-      customizeHint: "ስጦታ ከሆነ አጭር መልእክት ይጨምሩ።",
-      personalMessageLabel: "የካርድ መልእክት",
-      personalMessageHint: "ስም፣ ምኞት (ቢበዛ 280 ፊደላት)።",
-      personalMessagePlaceholder: "ለምሳሌ፦ በፍቅር — አ እና ም",
+      errorEmpty: "ምንም አልመረጡም።",
+      errorGeneric: "ትዕዛዙን መላክ አልተቻለም። እንደገና ይሞክሩ።",
+      errorNetwork: "ኢንተርኔት ላይ ችግር አለ። ትንሽ ቆይተው ይሞክሩ።",
+      customizeTitle: "የመጨረሻ ዝርዝሮች",
+      // Original was stiff. "ስጦታ ከሆነ" is natural Amharic for "if it's a gift".
+      customizeHint: "አበባው ሲደርስ እንዴት እንዲቀርብ ይፈልጋሉ? ስጦታ ከሆነ የካርድ መልእክት ይጨምሩ።",
+      personalMessageLabel: "የካርድ መልእክት (አስፈላጊ አይደለም)",
+      personalMessageHint: "ስም ወይም አጭር ምኞት — እስከ 280 ፊደላት።",
+      personalMessagePlaceholder: "ለምሳሌ፦ በፍቅር፣ በዓመቱ ቀን — አ እና ም",
       boxSizeLabel: "የማቅረቢያ መጠን",
-      boxSizeAsInCart: "ከላይ በመረጥኩት መሰረት",
-      boxSizeStandard: "Petite (ትንሽ) አይነት",
-      boxSizeNova: "Grand (ትልቅ) አይነት",
+      boxSizeAsInCart: "ከዝርዝሬ ጋር ተመሳሳይ ይሁን",
+      boxSizeStandard: "Petite — ለትንሽ አቀራረብ",
+      boxSizeNova: "Grand — ለሰፊ፣ ለሚታወስ አቀራረብ",
     },
     orderSuccess: {
-      title: "ትዕዛዝዎ ደርሶናል!",
-      body: "እናመሰግናለን። በሰጡን ስልክ እንገናኝዎታለን፤ እንዲሁም በዋትስአፕ መረጃ እንልክልዎታለን።",
-      reference: "መለያ ቁጥር፦",
-      orderMore: "ተጨማሪ ይዘዙ",
+      // Original "ትዕዛዝዎ ደርሶናል!" was good but the body was robotic.
+      title: "ትዕዛዝዎ ደረሰን!",
+      body: "እናመሰግናለን — ትዕዛዙ ተቀምጧል። ስለ ክፍያ፣ ማድረሻ ጊዜ እና አበባ ዝርዝር ለማረጋገጥ በሰጡን ስልክ እናናግርዎታለን። ሂደቱን በWhatsApp እናሳውቆዎታለን።",
+      reference: "የትዕዛዝ ቁጥር፦",
+      orderMore: "ተጨማሪ ዕዘዙ",
       home: "ወደ መነሻ",
     },
     eventsShowcase: {
-      kicker: "ዝግጅቶች",
-      title: "መጠን፣ ብርሃን እና ጸጥታ",
+      kicker: "ዝግጅቶች እና ማስዋብ",
+      // Original title "መጠን፣ ብርሃን እና ጸጥታ" was a direct translation and a bit odd.
+      // "ለዓይን፣ ለካሜራ፣ ለትዝታ" (for the eye, for camera, for memory) is more evocative.
+      title: "ለዓይን፣ ለካሜራ፣ ለትዝታ",
       subtitle:
-        "ለሰርግ፣ ለግል ግብዣ ወይም ለፎቶ — አበባውን እንደ ካሜራ እና እንደ ስሜት እንዲሰማ ያደርጋል።",
-      weddingTitle: "የሰርግ ስነ ስርዓት",
-      weddingBody: "ከቤተክርስቲያን እስከ ምሽት ድግስ — አንድ የተቀናጀ የአበባ ታሪክ።",
-      galaTitle: "የኩባያ ዝግጅቶች",
-      galaBody: "ለመንገድ፣ ለመድረክ እና ለምርት ማስታወቂያ የተስማሚ አቀራረብ።",
-      intimateTitle: "ግል ግብዣ",
-      intimateBody: "ለውይይት የተዘጋጀ ቀለም እና ቀላል አበባ — ከፍተኛ ድምፅ ሳይኖር።",
+        "ለሰርግ፣ ለግል ግብዣ፣ ለፎቶ ስራ — አበባው ቦታው ላይ ታሪክ እንዲናገር እናደርጋለን።",
+      weddingTitle: "ሰርግ",
+      // Original was OK but generic. "ከጥዋቱ እስከ ምሽቱ" (from morning to night) is vivid.
+      weddingBody: "ከጥዋቱ ስነ ስርዓት እስከ ምሽቱ ድግስ — አንድ ቀለምና ሽታ ባለው የአበባ ታሪክ።",
+      galaTitle: "የድርጅት ዝግጅቶች እና ምርቃቶች",
+      galaBody: "ለመድረክ፣ ለብራንድ እና ለፎቶ የሚስማማ አቀራረብ — ፎቶው ላይ ይታያል።",
+      intimateTitle: "የግል ግብዣ",
+      // "ለወሬ የሚጋብዝ" (invites conversation) is a lovely natural Amharic phrase here.
+      intimateBody: "ለወሬ የሚጋብዝ ቀለልያለ አቀራረብ — ጩኸት ሳይኖረው ቦታውን ያለብሳል።",
       editorialTitle: "ፎቶ እና ማስዋብ",
-      editorialBody: "ለስዕል፣ ለማስታወቂያ እና ለትርኢት የተዘጋጀ አቀራረብ።",
+      editorialBody: "ለማስታወቂያ፣ ለፋሽን ወይም ለትርዒት — ካሜራ ላይ የሚኖር ቀለምና ቅርፅ።",
     },
   },
 };

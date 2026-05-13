@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
       { pathname: "/brand-mark.svg" },
       { pathname: "/rose-stem.svg" },
       { pathname: "/velvet-noir.png" },
+      { pathname: "/blush-garden.png" },
+      { pathname: "/orchid-zen.png" },
+      { pathname: "/arch-spray.png" },
     ],
     remotePatterns: [
       {
